@@ -10,7 +10,7 @@ En este proyecto se encuentra trabajando el grupo _PGT Software_ conformado por:
 
 ***
 
-![PGT](https://drive.google.com/file/d/0B7e5ukU8IzSDOW1JQ2N6eks3cGc/view?usp=sharing)
+![PGT](https://lh5.googleusercontent.com/o9gRg-L18HtdGnoY2RQtXIvNqdtKzTjEOo8k8-peq7CN0J0-rNcaVEXI-w0Rg9E_YnOUnIo-tGPaszo=w1920-h950-rw)
 
 
 
